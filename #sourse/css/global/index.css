@@ -1,0 +1,30 @@
+html, body, a, p {
+  font-family: "PT Sans", sans-serif;
+}
+
+:root {
+  --color-light: rgba(255, 255, 255, 1);
+  --color-dark: rgba(11, 11, 24, 1);
+  --color-grey: rgba(242, 245, 249, 1);
+  --color-blue: rgba(71, 145, 231, 1);
+  --background-blue: linear-gradient(90deg, #33B2DB 0%, #4691E7 100%);
+  --font-family-base: "Onest", sans-serif;
+  --container-width: 1290px;
+  --container-padding-x: 15px;
+  --transition-duration: 0.2s;
+  --100vw: calc(100vw - var(--scrollbar-width, 0px));
+  --header-topbar-bg: rgba(11, 11, 24, 1);
+  --header-topbar-text: rgba(255, 255, 255, 0.75);
+  --header-topbar-text-hover: rgba(255, 255, 255, 1);
+  --header-topbar-height: 34px;
+  --header-main-bg: rgba(255, 255, 255, 1);
+  --header-main-height: 78px;
+  --catalog-bg: rgba(255, 255, 255, 1);
+  --catalog-item-hover: var(--background-blue);
+  --catalog-item-active-bg: var(--color-dark);
+  --catalog-sub-bg: #bfe5f8;
+  --search-border: rgba(230, 236, 245, 1);
+  --search-btn-bg: var(--color-dark);
+  --search-btn-text: #fff;
+  --mobile-menu-width: 320px;
+}
